@@ -1,8 +1,9 @@
 // Central place for every build-time environment variable.
 // (CRA only inlines `process.env.REACT_APP_*` when written out literally.)
 //
-// `scripts/check-env.js` (run as `prebuild`) fails the build if any of these
-// are missing, so the fallbacks below only matter in local development.
+// Prices are now edited in Sanity (see lib/usePrices.js). The REACT_APP_* price
+// variables below are only the FALLBACK shown if Sanity can't be reached or the
+// "Prices" document hasn't been published yet.
 
 const PRICE_FALLBACK = "PRICE NOT FOUND";
 

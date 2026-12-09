@@ -4,6 +4,7 @@ import App from "./App";
 // Keep the test offline: the gallery would otherwise hit Sanity.
 jest.mock("./lib/sanityClient", () => ({
   fetchGalleryImages: () => Promise.resolve({ Bridal: [], Party: [] }),
+  fetchPrices: () => Promise.resolve({}),
   urlFor: () => ({ width: () => ({ auto: () => ({ url: () => "" }) }) }),
 }));
 
