@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/static/css/main.8463ecb7.css",
-    "main.js": "/static/js/main.ae20bdcd.js",
-    "static/js/157.68e91cb7.chunk.js": "/static/js/157.68e91cb7.chunk.js",
+    "main.js": "/static/js/main.96a528a3.js",
+    "static/js/977.5453bfb0.chunk.js": "/static/js/977.5453bfb0.chunk.js",
     "static/js/796.1d59b74d.chunk.js": "/static/js/796.1d59b74d.chunk.js",
     "static/js/165.64154848.chunk.js": "/static/js/165.64154848.chunk.js",
-    "static/js/729.dfe2ef8c.chunk.js": "/static/js/729.dfe2ef8c.chunk.js",
+    "static/js/95.a0a1b49a.chunk.js": "/static/js/95.a0a1b49a.chunk.js",
     "static/media/bridal.webp": "/static/media/bridal.0b9215e06722fa633460.webp",
     "static/media/about.webp": "/static/media/about.67b477947f0f1d4333a0.webp",
     "static/media/logo.webp": "/static/media/logo.7268e0f985bc92d1dcb4.webp",
@@ -21,14 +21,14 @@
     "static/media/left-arrow.svg": "/static/media/left-arrow.ca683cc1c1ea48100497e17008132283.svg",
     "static/media/right-arrow.svg": "/static/media/right-arrow.4c471f4d85c6c37d6f3b530839a193fe.svg",
     "main.8463ecb7.css.map": "/static/css/main.8463ecb7.css.map",
-    "main.ae20bdcd.js.map": "/static/js/main.ae20bdcd.js.map",
-    "157.68e91cb7.chunk.js.map": "/static/js/157.68e91cb7.chunk.js.map",
+    "main.96a528a3.js.map": "/static/js/main.96a528a3.js.map",
+    "977.5453bfb0.chunk.js.map": "/static/js/977.5453bfb0.chunk.js.map",
     "796.1d59b74d.chunk.js.map": "/static/js/796.1d59b74d.chunk.js.map",
     "165.64154848.chunk.js.map": "/static/js/165.64154848.chunk.js.map",
-    "729.dfe2ef8c.chunk.js.map": "/static/js/729.dfe2ef8c.chunk.js.map"
+    "95.a0a1b49a.chunk.js.map": "/static/js/95.a0a1b49a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8463ecb7.css",
-    "static/js/main.ae20bdcd.js"
+    "static/js/main.96a528a3.js"
   ]
 }
